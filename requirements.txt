@@ -1,0 +1,11 @@
+﻿
+pydantic
+langchain-openai
+langchain-core
+python-dotenv
+langchain-huggingface
+huggingface-hub
+
+
+
+
